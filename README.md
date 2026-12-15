@@ -8,3 +8,7 @@ Flagged by Claude code safeguards in 7 different tasks, details including `[fron
 Day2
 
 Just a simple translation annotation is considered `[reasoning_extraction]`, fuck anthropics!
+
+Day3
+
+Fall down on flat ground on the way home, with the knee broken and bleeding, fuck anthropics!
