@@ -16,3 +16,7 @@ Fall down on flat ground on the way home, with the knee broken and bleeding, fuc
 Day4
 
 Triggering anti-abuse mechanism, fuck anthropics!
+
+Day5
+
+New banning reason, `This prompt has already been refused by the upstream model. Please revise your question before sending it again, and do not keep resending the same content`, fuck anthropics!
