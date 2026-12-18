@@ -12,6 +12,7 @@ Even a simple translation annotation was flagged as `[reasoning_extraction]`, fu
 Day3
 
 Fall down on flat ground on the way home, with the knee broken and bleeding, fuck Anthropic!
+
 Day4
 
 Triggering the anti-abuse mechanism, fuck Anthropic!
