@@ -28,3 +28,7 @@ It's getting colder and colder in Shanghai, fuck Anthropic!
 Day7
 
 After weekend, here is the Monsday that nothing to do, boring, asleep, fuck Anthropic!
+
+Day8
+
+No thanks, fuck Anthropic!
