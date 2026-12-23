@@ -25,6 +25,6 @@
 
 <div align="center">
 
-<sub>Satirical workday streak by <a href="https://github.com/JustVelkhana">@JustVelkhana</a> · Beautified & Day 9 logged by <strong>Antigravity</strong> ✨</sub>
+<sub>Satirical workday streak by <a href="https://github.com/JustVelkhana">@JustVelkhana</a> · Beautified by <strong>Antigravity</strong> ✨</sub>
 
 </div>
